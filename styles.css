@@ -378,12 +378,6 @@ h1{
     flex-direction:column;
     padding:18px 0
   }
-  @media(max-width:760px) {
-  .iteration-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
   .nav{gap:14px
   }
 
@@ -404,6 +398,9 @@ h1{
   .section-grid,.case-grid{
     grid-template-columns:1fr;
     gap:26px
+  }
+  .iteration-grid {
+    grid-template-columns: 1fr;
   }
 
   .entry-header,.project-meta{
